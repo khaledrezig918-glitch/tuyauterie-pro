@@ -1,0 +1,1 @@
+{"name": "Tuyauterie Pro", "short_name": "Tuyauterie Pro", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#101b29", "theme_color": "#101b29", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
